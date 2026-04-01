@@ -1,1 +1,1 @@
-# hnjmk-nj
+real name Nathaniel Bentley (c. 1735 – 1809), was an English merchant known for his filthy appearance. Once nicknamed "the beau of Leadenhall Street", in his late thirties Bentley became parsimonious and stopped cleaning himself and his shop. He and his shop became well known and were lampooned in the press. People visited the outlet to see the squalor and noted that he wa
